@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación Bavaria S.A.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Definición de colores personalizados para Tailwind */
+        :root {
+            --color-red: #e31b25;
+            --color-black: #000000;
+            --color-white: #fefefd;
+        }
+
+        .bg-bavaria-red { background-color: var(--color-red); }
+        .text-bavaria-red { color: var(--color-red); }
+        .bg-bavaria-black { background-color: var(--color-black); }
+        .text-bavaria-white { color: var(--color-white); }
+        .bg-bavaria-white { background-color: var(--color-white); }
+        
+        .bg-pattern {
+            background-image: url('https://st2.depositphotos.com/1371034/9707/v/950/depositphotos_97077606-stock-illustration-seamless-pattern-of-playing-card.jpg');
+            background-repeat: repeat;
+        }
+
+        .slide {
+            display: none;
+            width: 100%;
+            height: 100vh;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        .slide.active {
+            display: flex;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-pattern font-sans">
+
+    <!-- Diapositiva 1: Tono de Voz -->
+    <div id="slide1" class="slide active">
+        <div class="flex flex-col w-1/2 p-10 bg-bavaria-black text-bavaria-white">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-8 text-center">TONO DE VOZ</h1>
+            <div class="text-base md:text-lg leading-relaxed space-y-4">
+                <div class="ml-4">
+                    <h2 class="text-xl md:text-2xl font-bold mb-2 text-bavaria-red">Corporativo</h2>
+                    <p class="mb-2"><strong>Formal, estratégico y aspiracional.</strong> Enfatiza la sostenibilidad, la innovación y la responsabilidad.</p>
+                    <p class="text-sm italic">Ejemplo: cero emisiones 2040, economía circular, campañas de consumo responsable.</p>
+                </div>
+                <div class="ml-4">
+                    <h2 class="text-xl md:text-2xl font-bold mb-2 text-bavaria-red">Marcas</h2>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><strong>Águila:</strong> Festiva, patriótica, humorística (<span class="font-bold">#SíSomos</span>).</li>
+                        <li><strong>Club Colombia:</strong> Premium, sofisticada, artesanal.</li>
+                        <li><strong>Poker:</strong> Cercana, tradicional, enfocada en la amistad.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-col w-1/2 p-10 bg-pattern items-center justify-center space-y-8">
+            <div class="w-4/5 h-1/2 overflow-hidden rounded-xl">
+                <img src="https://i.revistapym.com.co/old/2019/02/Aguila-1.jpg?w=480" alt="Campaña de la marca Águila" class="w-full h-full object-cover">
+            </div>
+            <div class="w-4/5 h-1/2 overflow-hidden rounded-xl">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS01j7WMR1eZfc6gZBAO0EifpnGModnukIS0w&s" alt="Imagen publicitaria de la marca Club Colombia" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </div>
+
+    <!-- Diapositiva 2: Personalidad de la Marca -->
+    <div id="slide2" class="slide flex-col justify-between items-center">
+        <div class="w-full h-1/4 flex flex-col items-center justify-center bg-bavaria-black p-8">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-bavaria-red">PERSONALIDAD DE LA MARCA</h1>
+            <p class="text-bavaria-white text-lg mt-4 text-center">
+                Se proyecta como una marca responsable, orgullosa de su herencia y profundamente comprometida con la sociedad y el medio ambiente.
+            </p>
+        </div>
+        <div class="w-full flex-1 flex flex-row items-start justify-around px-10 pt-10 pb-4 space-x-8">
+            <div class="flex flex-col items-center w-1/3">
+                <div class="w-full h-48 rounded-xl overflow-hidden">
+                    <img src="https://i0.wp.com/www.halconesypalomas.com/wp-content/uploads/2023/03/BavariaABINbev.jpg?fit=520%2C275&ssl=1" alt="Edificio de Bavaria" class="w-full h-full object-cover">
+                </div>
+                <p class="mt-4 text-bavaria-black text-base text-center">
+                    <strong>Resiliente y adaptable:</strong> Mantiene una imagen de liderazgo y solidez a pesar de los desafíos.
+                </p>
+            </div>
+            <div class="flex flex-col items-center w-1/3">
+                <div class="w-full h-48 rounded-xl overflow-hidden">
+                    <img src="https://pbs.twimg.com/media/Dc3bNnkVwAEFDLk.jpg" alt="Personas trabajando en el campo" class="w-full h-full object-cover">
+                </div>
+                <p class="mt-4 text-bavaria-black text-base text-center">
+                    <strong>Socialmente consciente:</strong> A través de su campaña "Mejor con Cerveza" y sus pilares de sostenibilidad.
+                </p>
+            </div>
+            <div class="flex flex-col items-center w-1/3">
+                <div class="w-full h-48 rounded-xl overflow-hidden">
+                    <img src="https://media.licdn.com/dms/image/v2/D5612AQEP6TitXE0BbQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1712682219213?e=2147483647&v=beta&t=PMzDzuIZ2DBnc2a2JgyzxlSclljcvzUmF3P2wZMAPg8" alt="Gente reunida celebrando" class="w-full h-full object-cover">
+                </div>
+                <p class="mt-4 text-bavaria-black text-base text-center">
+                    <strong>Auténtica y con herencia:</strong> Anclada en la historia y la cultura colombiana, celebrando la colombianidad en sus campañas.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Diapositiva 3: Experiencia del Usuario -->
+    <div id="slide3" class="slide flex-col justify-between">
+        <div class="w-full h-1/4 flex flex-col items-center justify-center bg-bavaria-red p-8">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-bavaria-white">EXPERIENCIA DEL USUARIO</h1>
+            <p class="text-bavaria-white text-lg mt-4 text-center">
+                Es en general positiva, marcada por la familiaridad y la confianza.
+            </p>
+        </div>
+        <div class="w-full flex-1 flex flex-row items-start justify-around px-10 pt-10 pb-4 space-x-8">
+            <div class="flex flex-col items-center w-1/3">
+                <div class="w-full h-48 rounded-xl overflow-hidden">
+                    <img src="https://www.cervezapoker.com/sites/g/files/seuoyk231/files/2024-02/CARDFRONT4_4.png" alt="Botella de Cerveza Poker" class="w-full h-full object-contain">
+                </div>
+                <p class="mt-4 text-bavaria-black text-base text-center">
+                    <strong>Relación calidad-precio:</strong> Los productos ofrecen un buen equilibrio entre calidad y precio, siendo accesibles y confiables.
+                </p>
+            </div>
+            <div class="flex flex-col items-center w-1/3">
+                <div class="w-full h-48 rounded-xl overflow-hidden">
+                    <img src="https://www.cervezaaguila.com/sites/g/files/seuoyk441/files/2024-03/AguilaOriginal_Botella330_Frontal%20%281%29%20%281%29%20%282%29.png" alt="Botella de Cerveza Águila" class="w-full h-full object-contain">
+                </div>
+                <p class="mt-4 text-bavaria-black text-base text-center">
+                    <strong>Sabor y percepción:</strong> Se describen como "suave", "ligero" y "refrescante", lo que los hace muy populares en el clima de Colombia.
+                </p>
+            </div>
+            <div class="flex flex-col items-center w-1/3">
+                <div class="w-full h-48 rounded-xl overflow-hidden">
+                    <img src="https://www.bavaria.co/sites/g/files/seuoyk1666/files/2023-10/Botella_800_0.png" alt="Botella de Club Colombia" class="w-full h-full object-contain">
+                </div>
+                <p class="mt-4 text-bavaria-black text-base text-center">
+                    <strong>Familiaridad y lealtad:</strong> La experiencia es participar en un hábito social y cultural muy arraigado, lo que genera una gran lealtad.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Controles de Navegación -->
+    <div class="fixed bottom-4 left-1/2 -translate-x-1/2 flex space-x-4">
+        <button id="prevBtn" class="btn bg-gray-300 text-gray-800 hover:bg-gray-400">Anterior</button>
+        <button id="nextBtn" class="btn bg-bavaria-red text-bavaria-white hover:bg-bavaria-red/80">Siguiente</button>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            slides[index].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            currentSlide = (currentSlide + direction + slides.length) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        document.getElementById('nextBtn').addEventListener('click', () => changeSlide(1));
+        document.getElementById('prevBtn').addEventListener('click', () => changeSlide(-1));
+
+        // Inicializar la primera diapositiva
+        document.addEventListener('DOMContentLoaded', () => {
+            showSlide(currentSlide);
+        });
+    </script>
+
+</body>
+</html>
